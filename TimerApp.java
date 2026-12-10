@@ -66,6 +66,8 @@ public class TimerApp extends JFrame {
         });
     }
 
+    //my timer app
+
     private void write(String message) {
         log.append(message + "\n");
         log.setCaretPosition(log.getDocument().getLength());
